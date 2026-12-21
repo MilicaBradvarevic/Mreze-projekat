@@ -43,11 +43,21 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Games\KoZnaZnaIgra.cs" />
+    <Compile Include="Games\SlagalicaIgra.cs" />
+    <Compile Include="Games\SpojniceIgra.cs" />
+    <Compile Include="Models\Igrac.cs" />
+    <Compile Include="Network\MrezniHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Data\ko_zna_zna.txt" />
+    <Content Include="Data\spojnice.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
