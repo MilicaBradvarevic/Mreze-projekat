@@ -1,0 +1,29 @@
+# Visual Studio build outputs
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache / user files
+.vs/
+*.user
+*.userosscdn
+*.userprefs
+*.suo
+*.csproj.user
+*.csproj.filters
+*.dbmdl
+*.jfm
+*.pgi
+*.Publish.xml
+*.vscode/
+.idea/
