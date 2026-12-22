@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="TVSlagalica/TVSlagalica.csproj" />
+  <Project Path="SlagalicaKlijent/SlagalicaKlijent.csproj" Id="bb37f823-2102-46be-9fc3-9fc64b2b5075" />
+  <Project Path="TVSlagalica/SlagalicaServer.csproj" Id="2b9bd1e2-f9ad-44d1-81a5-8be3bf0a76bc" />
 </Solution>
